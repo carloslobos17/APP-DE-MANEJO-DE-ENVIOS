@@ -1,0 +1,13 @@
+﻿@model Parcial1DPWA.Models.Cliente
+
+<h2>Eliminar cliente</h2>
+
+<h4>¿Estás seguro que deseas eliminar esto?</h4>
+<div>
+	<strong>@Model.Nombre</strong> con el numero $@Model.Telefono
+</div>
+<form asp-action="Delete">
+	<input type="hidden" asp-for="Id" />
+	<button type="submit" class="btn btn-danger">Eliminar</button>
+	<a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

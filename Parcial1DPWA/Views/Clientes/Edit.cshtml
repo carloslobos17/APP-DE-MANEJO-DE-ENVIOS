@@ -1,0 +1,40 @@
+﻿@model Parcial1DPWA.Models.Cliente
+
+<h2>Editar Cliente</h2>
+
+
+<input type="hidden" asp-for="Id" />
+
+<form asp-action="Edit">
+	<div>
+		<label>Nombre</label>
+		<input asp-for="Nombre" class="form-control" />
+		<span asp-validation-for="Nombre"></span>
+	</div>
+	<div>
+		<label>Telefono</label>
+		<input asp-for="Telefono" class="form-control" />
+		<div asp-validation-summary="All" class="text-danger"></div>
+		<span asp-validation-for="Telefono"></span>
+	</div>
+	<div>
+		<label>Email</label>
+		<input asp-for="Email" class="form-control" />
+		<span asp-validation-for="Email"></span>
+	</div>
+	<div>
+		<label>Direccion</label>
+		<textarea asp-for="Direccion" class="form-control"></textarea>
+	</div>
+	<div>
+		<label>FechaRegistro</label>
+		<input asp-for="FechaRegistro" class="form-control" />
+		<span asp-validation-for="FechaRegistro"></span>
+	</div>
+@* 	<div>
+		<label>Modificado por</label>
+		<input asp-for="ModificadoPor" class="form-control" />
+		<span asp-validation-for="ModificadoPor"></span>
+	</div> *@
+	<button type="submit" class="btn btn-primary">Guardar</button>
+</form>

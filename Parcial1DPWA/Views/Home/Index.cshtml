@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<h1>Clientes disponibles</h1>
+
+<div class="row">
+    @foreach (var cliente in Model)
+    {
+        <div class="col-md-4">
+            <div class="card-mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">@cliente.Nombre</h5>
+                    <p class="card-text">@cliente.Telefono</p>
+                    <p><strong>Email: </strong>@cliente.Email</p>
+                    <p><strong>Direccion: </strong>@cliente.Direccion</p>
+                    <p><strong>FechaRegistro: </strong>@cliente.FechaRegistro</p>
+                </div>
+            </div>
+        </div>        
+    }
+</div>
