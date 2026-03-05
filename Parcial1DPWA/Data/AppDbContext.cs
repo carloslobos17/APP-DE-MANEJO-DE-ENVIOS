@@ -15,6 +15,10 @@ namespace Parcial1DPWA.Data
         public DbSet<Paquete> Paquetes { get; set; }
         public DbSet<EstadosEnvio> EstadosEnvios { get; set; }
 
+        public DbSet<Sucursal> Sucursals { get; set; }
+
+        public DbSet<Admin> Admins { get; set; }
+
         //auditoria
         public override async Task<int> SaveChangesAsync(CancellationToken cancellationToken = default)
         {

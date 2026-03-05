@@ -9,6 +9,9 @@ namespace Parcial1DPWA.Models
         public int Id { get; set; }
 
         [Required]
+        public string Costo { get; set; }
+
+        [Required]
         public int ClienteId { get; set; }
 
         [ForeignKey("ClienteId")]
@@ -26,7 +29,7 @@ namespace Parcial1DPWA.Models
         [ForeignKey("EstadosEnvioId")]
         public EstadosEnvio EstadosEnvio { get; set; }
 
-        [InverseProperty("Envio")]  // ✅
+        [InverseProperty("Envio")]
         public ICollection<Paquete> Paquetes { get; set; }
     }
 }
